@@ -1,0 +1,28 @@
+[
+  {
+    "task": "Разберись по PUMP-99 и оформи заявку."
+  },
+  {
+    "step": 1,
+    "allowed": [
+      "status"
+    ],
+    "action": "status",
+    "model": "TF-IDF + LogisticRegression",
+    "scores": {
+      "status": 0.0427
+    }
+  },
+  {
+    "mcp": "status",
+    "code": "pump-99"
+  },
+  {
+    "result": {
+      "error": "Код не найден в реестре equipment_registry.json"
+    }
+  },
+  {
+    "decision": "Код не найден в реестре equipment_registry.json"
+  }
+]
